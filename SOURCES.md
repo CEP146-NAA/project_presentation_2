@@ -8,18 +8,10 @@ All articles, official announcements, and research materials used for this proje
 Organization: Queen's University
 Date: October 13, 2026
 URL: https://www.queensu.ca/provost/teaching-and-learning/teaching-and-learning-communications/guidelines
-2. AP Exam Security Policy
-Organization: College Board
-Date: 2026 (accessed December 2026)
-URL: https://apcentral.collegeboard.org/exam-administration-ordering-scores/administering-exams/exam-policies/exam-security
-3. Information for Candidates – Written Exams
+2. Information for Candidates – Written Exams
 Organization: Joint Council for Qualifications (JCQ)
 Date: Effective September 1, 2026
 URL: https://www.jcq.org.uk/knowledge-hub/written-exams/
-4. On-screen Examinations
-Organization: Joint Council for Qualifications (JCQ)
-Date: Effective September 1, 2026
-URL: https://www.jcq.org.uk/knowledge-hub/on-screen-examinations/
 
 ## News Articles & Reports
 - *Add source title, publication, date, and URL*
@@ -43,13 +35,5 @@ URL: https://m.koreaherald.com/article/10902427
 Publication: KBS World
 Date: October 13, 2026
 URL: https://world.kbs.co.kr/service/news_view.htm?Seq_Code=204822&lang=e
-
-## Technology References
-1. How to Use Meta AI on AI Glasses
-Organization: Meta
-URL: https://www.meta.com/help/ai-glasses/977597606858973/
-2. Ray-Ban Meta Smart Glasses
-Organization: Ray-Ban / Meta
-URL: https://www.ray-ban.com/usa/discover-ray-ban-meta-smart-glasses/clp
 
 **Note:** Keep the Queen's University announcement and the Yonhap October 13 article as your two most important references. They directly support the Canadian policy angle and the real-world cheating incidents.
