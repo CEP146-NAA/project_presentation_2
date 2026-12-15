@@ -1,4 +1,4 @@
-# AI Current Event Project: ..
+# AI Current Event Project: AI Smart Glasses and Exam Cheating: The New Challenge to Academic Integrity
 
 ## 👥 Team Members
 | Name | Student Number | Role |
@@ -10,8 +10,13 @@
 ---
 
 ## 📌 Topic Summary
-..
+AI smart glasses are wearable devices that look similar to ordinary prescription glasses but can contain cameras, microphones, wireless connectivity, AI assistants, speakers, and sometimes small displays.
 
+These technologies can help people with everyday tasks, such as taking pictures, receiving information, translating languages, and accessing hands-free assistance.
+
+However, they also create a new academic integrity challenge. Students could potentially use smart glasses to capture examination questions, transmit information to an AI system, and receive answers without using a visible phone or computer.
+
+In 2026, actual cheating incidents and new examination policies demonstrated why educational institutions are increasingly concerned about these devices.
 ---
 
 ## 🔍 Key Findings
