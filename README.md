@@ -10,18 +10,27 @@
 ---
 
 ## 📌 Topic Summary
-AI smart glasses are wearable devices that look similar to ordinary prescription glasses but can contain cameras, microphones, wireless connectivity, AI assistants, speakers, and sometimes small displays.
+Our topic explores how AI-powered smart glasses are creating new challenges for academic integrity and examination security.
 
-These technologies can help people with everyday tasks, such as taking pictures, receiving information, translating languages, and accessing hands-free assistance.
+Devices such as Ray-Ban Meta combine cameras, microphones, wireless connectivity and AI assistants. Some models also feature small displays integrated into the lenses.
 
-However, they also create a new academic integrity challenge. Students could potentially use smart glasses to capture examination questions, transmit information to an AI system, and receive answers without using a visible phone or computer.
+Although these devices offer useful everyday and accessibility features, they could potentially be misused during examinations to capture questions and receive unauthorized AI assistance.
 
-In 2026, actual cheating incidents and new examination policies demonstrated why educational institutions are increasingly concerned about these devices.
+In October 2026, incidents in South Korea demonstrated that this concern was no longer hypothetical. Universities and examination organizations, including Queen's University, the College Board and the UK's examination authorities, have established or reinforced restrictions on smart glasses and other AI-enabled wearable technologies.
+
+Our project examines how this technology works, its impact on education, and the ethical challenges involving privacy, fairness and accessibility.
 ---
 
 ## 🔍 Key Findings
-- *To be updated after completing research in `/research-notes`.*
+🔍 Key Findings
 
+1. Real-world cheating incidents: Yonhap News Agency reported on October 13, 2026, that two university applicants in South Korea were caught using AI glasses during entrance examinations at Yonsei University and the University of Seoul.
+2. Canadian university response: Queen's University introduced interim guidance on October 13, 2026, restricting AI-enabled wearable technologies during in-person assessments, while allowing approved accessibility accommodations.
+3. College Board restrictions: The College Board explicitly prohibits smart glasses during SAT and AP examinations.
+4. UK examination regulations: The Joint Council for Qualifications introduced examination guidance effective September 1, 2026, identifying smart glasses as unauthorized examination materials.
+5. Technology: Smart glasses can combine cameras, microphones, wireless connections, AI processing and audio or visual outputs. However, features vary between manufacturers and models.
+6. Ethical concerns: The main concerns include academic fairness, student privacy, accessibility for people with disabilities and the difficulty of identifying unauthorized wearable technology.
+7. Proposed solutions: Universities should establish clear examination policies, provide approved accessibility exemptions, introduce consistent inspection procedures and develop assessments that better evaluate students' independent understanding.
 ---
 
 ## 🎥 Presentation Video
@@ -31,7 +40,7 @@ In 2026, actual cheating incidents and new examination policies demonstrated why
 ---
 
 ## 💬 Discussion Question
-> ..
+"Since AI smart glasses look almost identical to regular prescription glasses, how should universities protect exam integrity without violating students' privacy or disadvantaging students who need assistive eyewear?"
 
 ---
 
