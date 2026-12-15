@@ -36,7 +36,7 @@ The university stated that AI-enabled wearable technologies should generally not
 - Queen's University – Interim Guidance on Wearable AI-enabled Technologies During Assessments (October 13, 2026)
 
 ## **Finding 3: The College Board explicitly prohibits smart glasses**
-SAT PARTICIPATION INCREASES FOR THE FIRST TIME SINCE 2020; PSAT/NMSQT TESTING BEGINS NATIONWIDE
+**SAT PARTICIPATION INCREASES FOR THE FIRST TIME SINCE 2020; PSAT/NMSQT TESTING BEGINS NATIONWIDE**
  
 **College Board**
 The College Board's SAT and AP examination security rules explicitly prohibit smart glasses and other unauthorized electronic devices.
