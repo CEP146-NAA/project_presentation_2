@@ -1,9 +1,3 @@
-## Part 2: Reflection Document
-
-Your group must write a reflection and save it as `reflection.md` in your repository root.
-
-**Use the exact structure below.** Your instructor will use this structure when grading your reflection. Missing sections will affect your grade.
-
 ---
 
 ### Part A — AI Grading Reflection
