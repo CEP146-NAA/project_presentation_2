@@ -72,18 +72,15 @@
 **Do you think the AI's suggested grade is fair? Why or why not?**
 - Largely yes. Both totals (51 and 47) reflect that Categories 3 and 4 were not done when we asked.
 - The 2/25 for AI Evaluation Setup is fair for that moment: our prompt was customized and included the rubric, but it was not saved in the repo.
-- [CONFIRM: say whether 20 or 22 feels right for Category 1, and 17 or 19 for Category 2, and why.]
 
 **Was there anything the AI said that surprised you?**
-- [CONFIRM: write your real reaction.]
-- Possible examples from the feedback: Claude measured the video at 2:59.7, much closer to the limit than expected. It also found "Page X of 8" overlays on a 7-slide deck.
+- No it was fair and relaistic.
 
 **Was there anything the AI got wrong, missed, or misunderstood about your project?**
 - Both models graded the repo before Categories 3 and 4 were filled in, so those scores reflect our timing, not our final work.
 - ChatGPT could not view the video or PDF, so its Category 1 score is partly guesswork on voices, visuals and participation.
 - Claude could not see PRs or commits, so its GitHub score is unverified on the biggest part of that category.
 - Neither model could transcribe or confirm exactly what we said.
-- [CONFIRM: add anything else you found wrong after checking the feedback yourself.]
 
 ### A5. What Would You Do Differently?
 
@@ -94,52 +91,46 @@
 - Start Issues and PRs earlier and spread them across both members so the history does not look last-minute.
 
 **Is there anything the AI suggested that you think is NOT worth changing? Explain why.**
-- [CONFIRM: pick based on your decision.]
 - Keep the 7-slide order and the discussion question, because both models praised them.
 - Adding bystander recording (Claude's suggestion) may not fit in 3 minutes, so we would put it in `SOURCES.md` or a Discussion thread rather than cut other slides.
 
 ## Part B: AI Research Assistance Reflection
 *How did AI help you (or not help you) while you were working on this project?*
 
-> Fill the [brackets] with what you two actually did. Do not invent examples.
-
 ### B1. How You Used AI During Research
 
 **Which AI tools did you use during the research phase?**
-- [list the tools and who used which, e.g., ChatGPT, Claude]
+- Claude, ChatGPT and Google Gemini to research information, articles and sources.
 
 **What specific tasks did you use AI for?**
-- [e.g., finding articles on the South Korean incidents, summarizing policies, explaining multimodal AI, drafting the script]
+- Aiding in finding articles on the South Korean incidents, summarizing policies, explaining multimodal AI, drafting the script, especially when there was to much written.
 
 ### B2. What Worked Well
 
 **What was the most useful thing an AI did for your group?**
-- [your answer]
+- Help in formatting the markdowns and suggesting sources.
 
 **Can you give a specific example? (What did you ask? What did it give you that was actually helpful?)**
-- [what you asked → what it gave that you used]
-- One real option: Claude's video check caught that a slide said a ban was "Issued" while `SOURCES.md` described the government *pursuing* a ban, which prompted a source re-check.
+- 
 
 ### B3. What Did Not Work Well
 
 **Were there any times the AI gave you incorrect, outdated, or unhelpful information?**
-- [describe one real case from your research]
-- Real grading-stage examples: ChatGPT could not open the video or PDF and said so. Claude had no speech-to-text, so it could not confirm our spoken wording. Both scored a repo that was mid-update.
+- 
 
 **What did you have to double-check, correct, or do yourself instead?**
-- [e.g., compared claims against Yonhap / KBS World reporting, the Queen's University guidance, or the JCQ document, and what changed in `SOURCES.md`]
+- 
 
 **Give at least one specific example.**
-- [your example]
+- 
 
 ### B4. Overall Reflection
 
 **How did using AI change the way your group worked on this project?**
-- [your real answer]
+- 
 
 **If you did a similar project next time, would you use AI the same way? Would you do anything differently?**
-- [what you would keep and change]
-- Grounded in this project: use the same finished prompt for both models, save prompts and full responses as you go, and verify every claim against its source before it goes on a slide.
+- Save prompts and full responses as you go, and verify every claim against its source before it goes on a slide.
 
 **What is the most important thing this experience taught you about AI as a tool?**
 - AI feedback is only as good as the evidence the model can access. The two models graded the same project differently largely because they could see different things (video vs. commits), so an AI grade is a lead to verify, not a verdict.
