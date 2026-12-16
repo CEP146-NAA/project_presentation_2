@@ -3,8 +3,8 @@
 ## 👥 Team Members
 | Name | Student Number | Role |
 |------|---------------|------|
-| Harrison Kang | 111442265 | . |
-| Jericho Untalasco | 105898266 | . |
+| Harrison Kang | 111442265 | Setup repository, Script, Slides, AI Evaluation |
+| Jericho Untalasco | 105898266 | Research, Sources, Reflection |
 
 ---
 
