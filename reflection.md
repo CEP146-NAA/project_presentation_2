@@ -19,7 +19,44 @@ Please review the project at the links below and suggest a grade using the rubri
 | | Explains why the topic matters to society | 4 |
 | | Ends with a thoughtful discussion question | 3 |
 | | All team members appear or speak | 3 |
-|
+| **2. GitHub Collaboration (25)** | Repo is organized and easy to navigate | 5 |
+| | Every member has commits | 6 |
+| | Issues, branches, and pull requests are used | 6 |
+| | README has team names, topic summary, YouTube link, discussion question, sources | 5 |
+| | Discussion board used for teamwork or peer responses | 3 |
+| **3. AI Evaluation Setup (25)** | Two different AI models used | 6 |
+| | Full prompts saved in the repo | 6 |
+| | Rubric included in the prompt for context | 5 |
+| | Full AI responses saved next to each prompt | 4 |
+| | Prompt is specific and thoughtful, not vague | 4 |
+| **4. Reflection Quality (25)** | Summarizes both AI grading results | 6 |
+| | Compares the two results (similarities, differences) | 6 |
+| | States a clear opinion on whether the group agrees with the suggested grade, with reasons | 6 |
+| | Reflects on how AI helped or didn't help the research | 4 |
+| | Honest and specific, with real examples | 3 |
+
+### Scoring Guide (per criterion)
+
+- **Full points:** clearly met, with evidence you can point to
+- **About 70%:** mostly met, with minor gaps
+- **About 40%:** partly met or thin
+- **0:** missing or can't be verified
+
+### Rules for the Grader
+
+1. Score every sub-criterion and name the evidence (e.g., "3 of 4 members have commits").
+2. If you can't access the repo or video, or can't verify something, say so. Don't assume it exists, and don't award points for it.
+3. Be strict on the video's time limit and the README checklist, since those are objective.
+
+---
+
+## Please Provide
+
+- A score for each sub-criterion and a subtotal out of 25 for each of the 4 categories
+- A total score out of 100
+- 2-3 specific strengths of this project
+- 2-3 specific areas that could be improved
+- Any other comments you think are useful
 
 ---
 
