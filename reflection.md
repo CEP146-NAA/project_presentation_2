@@ -4,8 +4,8 @@ You are a college instructor evaluating a student group project for a basic comp
 
 Please review the project at the links below and suggest a grade using the rubric provided. Give me a score for each category, an overall suggested grade, specific strengths, and areas to improve.
 
-**GitHub Repository:** [paste your link here]
-**YouTube Video:** [paste your YouTube link here]
+**GitHub Repository:** *https://github.com/CEP146-NAA/project_presentation_2/tree/main*
+**YouTube Video:** *https://youtu.be/y27UXOSxUNY*
 
 ---
 
