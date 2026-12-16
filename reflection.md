@@ -111,23 +111,21 @@
 - Help in formatting the markdowns and suggesting sources.
 
 **Can you give a specific example? (What did you ask? What did it give you that was actually helpful?)**
-- 
+- I asked Claude to help me remember markdown format and it refreshed my memory telling me how '#" and '*' work in what order and how they might change the document format.
 
 ### B3. What Did Not Work Well
 
 **Were there any times the AI gave you incorrect, outdated, or unhelpful information?**
-- 
+- There were a few cases pertaining to the sources. One of the original JCQ linked cases were not known when published, only that it was 'effective' within the last year. Although it was still a good source to read.
 
 **What did you have to double-check, correct, or do yourself instead?**
-- 
-
-**Give at least one specific example.**
-- 
+- I had to double check some of the dates on the sources so it fit the 'published within the last 6-12 month rule' and I had to check that the formatting of the docs and information to be effective and easy to understand.
 
 ### B4. Overall Reflection
 
 **How did using AI change the way your group worked on this project?**
-- 
+- It boosted the time efficency of the whole project and allowed for the smaller details and facts to be revised and improvised during feedback and assistance with AI.
+- It brought sources that were very effective.
 
 **If you did a similar project next time, would you use AI the same way? Would you do anything differently?**
 - Save prompts and full responses as you go, and verify every claim against its source before it goes on a slide.
