@@ -1,3 +1,26 @@
+## **AI Grading Prompt:**
+
+You are a college instructor evaluating a student group project for a basic computer science course about artificial intelligence.
+
+Please review the project at the links below and suggest a grade using the rubric provided. Give me a score for each category, an overall suggested grade, specific strengths, and areas to improve.
+
+**GitHub Repository:** [paste your link here]
+**YouTube Video:** [paste your YouTube link here]
+
+---
+
+## Grading Rubric (100 points total)
+
+| Category | Criterion | Points |
+|---|---|---|
+| **1. Content & Presentation (25)** | AI topic is recent (last 6-12 months) and relevant | 4 |
+| | Information is accurate and explained in simple, clear language | 6 |
+| | Video is organized and runs 2:30-3:00 | 5 |
+| | Explains why the topic matters to society | 4 |
+| | Ends with a thoughtful discussion question | 3 |
+| | All team members appear or speak | 3 |
+|
+
 ---
 
 ## Part 2: Reflection Document
