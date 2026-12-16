@@ -5,7 +5,6 @@
 |------|---------------|------|
 | Harrison Kang | 111442265 | . |
 | Jericho Untalasco | 105898266 | . |
-| Mohamed Ali | 115455263 | . |
 
 ---
 
@@ -34,8 +33,8 @@ Our project examines how this technology works, its impact on education, and the
 ---
 
 ## 🎥 Presentation Video
-- **YouTube Link (Public):** *Link will be added upon upload*
-- **Duration:** 2:30 – 3:00 minutes
+- **YouTube Link (Public):** *https://youtu.be/y27UXOSxUNY*
+- **Duration:** 3:00 minutes
 
 ---
 
